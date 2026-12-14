@@ -1,0 +1,26 @@
+/* instagram.css */
+.instagram{background:var(--cream);text-align:center}
+.instagram__title{margin-top:.9rem}
+.instagram__lead{margin:.9rem auto 0}
+.insta-handle{
+  display:inline-flex;align-items:center;gap:.6rem;margin-top:1.2rem;
+  font-family:var(--font-display);font-size:clamp(1.3rem,3vw,1.8rem);color:var(--green-dark);font-weight:700;
+}
+.insta-handle .lucide{width:28px;height:28px;color:var(--green)}
+.insta-handle .icon-brand{width:27px;height:27px;color:var(--green)}
+.insta-grid{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin:2.6rem 0;
+}
+.insta-grid a{
+  border-radius:var(--radius-md);overflow:hidden;aspect-ratio:1;position:relative;display:block;
+  box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),box-shadow .35s;
+}
+.insta-grid a:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+.insta-grid img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.insta-grid a:hover img{transform:scale(1.08)}
+.insta-grid a::after{
+  content:"";position:absolute;inset:0;background:rgba(32,92,50,.28);opacity:0;transition:opacity .3s;
+}
+.insta-grid a:hover::after{opacity:1}
+@media (max-width:900px){.insta-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:540px){.insta-grid{grid-template-columns:repeat(2,1fr)}}

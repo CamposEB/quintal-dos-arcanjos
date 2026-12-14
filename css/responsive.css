@@ -1,0 +1,17 @@
+/* responsive.css — ajustes globais de tablet/mobile */
+@media (max-width:1020px){
+  .grid-2{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:1rem}
+  .container{width:calc(100% - 2.2rem)}
+  .btn{width:100%;min-height:54px}
+  .hero__actions .btn,.contact__actions .btn,.day-use__actions .btn,.accommodation__actions .btn{width:100%}
+  .brand__name{font-size:1.02rem}
+  .brand__logo{width:47px;height:47px}
+  .section-head p{font-size:1rem}
+  .wa-float{width:56px;height:56px;right:.85rem;bottom:.85rem}
+}
+@media (max-width:380px){
+  .brand__tag{display:none}
+}

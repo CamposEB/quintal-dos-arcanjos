@@ -1,0 +1,21 @@
+/* structure.css */
+.structure{background:var(--white)}
+.structure__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.feature-card{
+  position:relative;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius-md);
+  padding:1.9rem 1.5rem 1.6rem;overflow:hidden;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s;
+}
+.feature-card::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(var(--green),var(--green-light));transform:scaleY(0);transform-origin:top;transition:transform .4s var(--ease)}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:transparent}
+.feature-card:hover::before{transform:scaleY(1)}
+.feature-card__icon{
+  width:58px;height:58px;border-radius:18px;display:grid;place-items:center;margin-bottom:1.15rem;
+  background:var(--green);color:#fff;transition:transform .35s var(--ease),background .35s;
+}
+.feature-card:hover .feature-card__icon{transform:rotate(-6deg) scale(1.06);background:var(--green-dark)}
+.feature-card__icon .lucide{width:27px;height:27px}
+.feature-card h3{margin-bottom:.45rem}
+.feature-card p{font-size:.96rem;color:var(--ink-soft)}
+@media (max-width:1020px){.structure__grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:540px){.structure__grid{grid-template-columns:1fr}}

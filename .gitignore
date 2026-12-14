@@ -1,0 +1,15 @@
+# Arquivos brutos do cliente — nao vao para o GitHub (o site usa assets/images/*.webp e og-image.png)
+assets/originals/*
+!assets/originals/LEIA-ME.md
+/assets/*.jpg
+/assets/*.jpeg
+/assets/*.png
+/assets/*.heic
+/assets/*.heif
+
+# Sistema / editores
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

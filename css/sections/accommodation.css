@@ -1,0 +1,30 @@
+/* accommodation.css — pernoite */
+.accommodation{background:var(--green-deep);color:var(--cream);overflow:hidden}
+.accommodation::before{
+  content:"";position:absolute;left:-160px;bottom:-160px;width:440px;height:440px;border-radius:50%;
+  background:radial-gradient(circle,rgba(139,195,74,.22) 0%,transparent 68%);pointer-events:none;
+}
+.stay-media{position:relative}
+.stay-media .img-frame{aspect-ratio:4/4.5;border-radius:var(--radius-lg) var(--radius-lg) 220px 220px}
+.stay-stat{
+  position:absolute;left:-16px;bottom:36px;background:var(--yellow-soft);color:var(--green-deep);
+  border-radius:var(--radius-md);padding:1.1rem 1.4rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.stay-stat strong{font-family:var(--font-display);font-size:2.4rem;line-height:1;display:block}
+.stay-stat span{font-weight:800;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+.accommodation .eyebrow{color:var(--yellow-soft)}
+.accommodation .eyebrow::before{background:var(--yellow-soft)}
+.accommodation h2{color:#fff;margin:1rem 0 1.1rem}
+.accommodation h2 em{font-style:italic;color:var(--yellow-soft)}
+.accommodation .check-list .lucide{background:rgba(255,244,184,.16);color:var(--yellow-soft)}
+.stay-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.stay-thumbs figure{border-radius:var(--radius-md);overflow:hidden;border:1px solid rgba(255,251,232,.2)}
+.stay-thumbs img{width:100%;height:130px;object-fit:cover;transition:transform .7s var(--ease)}
+.stay-thumbs figure:hover img{transform:scale(1.06)}
+.stay-thumbs figcaption{font-size:.82rem;font-weight:700;padding:.5rem .8rem;background:rgba(255,251,232,.08)}
+.accommodation__actions{margin-top:2.1rem;display:flex;flex-wrap:wrap;gap:.8rem}
+@media (max-width:900px){
+  .stay-media .img-frame{aspect-ratio:16/11}
+  .stay-stat{left:12px;bottom:12px;padding:.85rem 1.1rem}
+  .stay-stat strong{font-size:1.8rem}
+}

@@ -1,0 +1,16 @@
+/* contact.css */
+.contact{position:relative;color:#fff;overflow:hidden;isolation:isolate}
+.contact__bg{position:absolute;inset:0;z-index:-2}
+.contact__bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.contact::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(100deg,rgba(15,42,26,.94) 30%,rgba(23,63,38,.78) 70%,rgba(15,42,26,.6));
+}
+.contact__inner{max-width:720px}
+.contact h2{color:#fff;margin:1rem 0 1.1rem}
+.contact h2 em{font-style:italic;color:var(--yellow-soft)}
+.contact .eyebrow{color:var(--yellow-soft)}
+.contact .eyebrow::before{background:var(--yellow-soft)}
+.contact p{color:rgba(255,251,232,.88);font-size:1.08rem}
+.contact__actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.1rem}
+.contact__info{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.4rem}

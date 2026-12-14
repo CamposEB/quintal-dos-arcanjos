@@ -1,0 +1,4 @@
+/* layout.css — containers e grids */
+.container{width:min(var(--container),calc(100% - 3rem));margin-inline:auto;min-width:0}
+.hero>.container{flex:none}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
