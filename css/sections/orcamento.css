@@ -1,0 +1,38 @@
+/* orcamento.css — marquee, como funciona, formulário de orçamento e FAQ */
+.marquee{background:var(--green-deep);color:var(--cream);overflow:hidden;padding:.85rem 0}
+.marquee__track{display:flex;gap:1.6rem;width:max-content;animation:marquee 32s linear infinite;font-family:var(--font-display);font-size:1.05rem;letter-spacing:.04em;white-space:nowrap}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee__track{animation:none}}
+
+.passos{background:var(--cream)}
+.passos__grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;padding:0;margin:0}
+.passo{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:2rem 1.7rem;box-shadow:var(--shadow-sm)}
+.passo__num{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--green-dark);color:var(--yellow-soft);font-family:var(--font-display);font-size:1.35rem;margin-bottom:1.1rem}
+.passo p{color:var(--ink-soft);margin-top:.55rem}
+
+.orcamento{background:linear-gradient(180deg,var(--cream),var(--green-pale))}
+.orcamento__card{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,5vw,4rem);background:#fff;border:1px solid var(--line);border-radius:calc(var(--radius-lg) + 8px);box-shadow:var(--shadow-md);padding:clamp(1.8rem,4vw,3.2rem)}
+.orcamento__intro p{color:var(--ink-soft);margin-top:.9rem}
+.orcamento__diffs{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;gap:.8rem;font-weight:600;color:var(--green-deep)}
+.orcamento__diffs li{display:flex;align-items:center;gap:.65rem}
+.orcamento__diffs .lucide{color:var(--green)}
+.orcamento__form{display:grid;gap:1rem;align-content:start}
+.orcamento__form label{display:grid;gap:.4rem;font-weight:700;font-size:.95rem;color:var(--green-deep)}
+.orcamento__opt{font-weight:500;color:var(--ink-soft)}
+.orcamento__form input,.orcamento__form select,.orcamento__form textarea{font:inherit;font-weight:500;color:var(--ink);background:var(--cream);border:1.5px solid var(--line);border-radius:var(--radius-sm);padding:.8rem 1rem;width:100%}
+.orcamento__form input:focus,.orcamento__form select:focus,.orcamento__form textarea:focus{outline:3px solid rgba(50,141,69,.35);border-color:var(--green)}
+.orcamento__row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.orcamento__submit{justify-content:center;width:100%;cursor:pointer;border:0;font:inherit}
+.orcamento__note{font-size:.88rem;color:var(--ink-soft);text-align:center}
+
+.faq{background:var(--cream)}
+.faq__list{max-width:760px;margin-inline:auto;display:grid;gap:.9rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius-md);padding:1.15rem 1.4rem;box-shadow:var(--shadow-sm)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--green-deep);font-size:1.05rem}
+.faq details p{color:var(--ink-soft);margin-top:.7rem}
+
+@media (max-width:860px){
+  .passos__grid{grid-template-columns:1fr}
+  .orcamento__card{grid-template-columns:1fr}
+}
+@media (max-width:520px){.orcamento__row{grid-template-columns:1fr}}

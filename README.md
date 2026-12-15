@@ -107,8 +107,17 @@ automaticamente) e mantenha o `alt` atualizado.
 - As meta tags de compartilhamento são **absolutas** no `index.html`
   (`canonical`, `og:url`, `og:image`, `twitter:image` e o `image` do JSON-LD),
   apontando para `https://camposeb.github.io/quintal-dos-arcanjos/`. A imagem
-  exibida ao compartilhar o link é `assets/images/og-image.png` (1672×941).
-  Se o site mudar de domínio, atualize essas URLs.
+  exibida ao compartilhar o link é um JPG 1200×630 leve (~181 KB).
+  A capa antiga (`assets/images/og-image.png`, 1672×941, 3 MB) era pesada
+  demais: o WhatsApp/Facebook não exibiam a foto no preview mesmo após o
+  Facebook Debugger. **Atenção:** a capa atual está hospedada
+  temporariamente fora do repo (link expira em 17/12/2026) porque o envio
+  automatizado só sobe arquivos de texto. Migração permanente: salvar
+  `og-capa.jpg` em `assets/images/og-capa.jpg`, trocar as URLs de
+  `og:image`/`twitter:image`/JSON-LD para
+  `https://camposeb.github.io/quintal-dos-arcanjos/assets/images/og-capa.jpg`
+  e rodar o Facebook Debugger na URL do site. Se o site mudar de domínio,
+  atualize essas URLs.
 - Atualizar o site: `git add .`, `git commit -m "..."`, `git push origin main`.
 - Os arquivos brutos do cliente (downloads do Instagram em `assets/` e os
   originais em `assets/originals/`) ficam fora do Git pelo `.gitignore`;

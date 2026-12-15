@@ -3,6 +3,7 @@ import { initHeader, initMobileMenu, initActiveLink } from './navigation.js';
 import { initGallery } from './gallery.js';
 import { initRevealAnimations } from './animations.js';
 import { initWhatsAppLinks } from './whatsapp.js';
+import { initFormularioOrcamento } from './formulario.js';
 
 const renderIcons = () => {
   if (typeof window.lucide !== 'undefined') {
@@ -15,6 +16,7 @@ const init = () => {
   renderIcons();
   window.addEventListener('load', renderIcons, { once: true });
   initWhatsAppLinks();
+  initFormularioOrcamento();
   initHeader();
   initMobileMenu();
   initActiveLink();
